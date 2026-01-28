@@ -1,0 +1,6 @@
+﻿services:
+  lucasse-red:
+    image: lucasse-red
+    build:
+      context: .
+      dockerfile: Dockerfile
